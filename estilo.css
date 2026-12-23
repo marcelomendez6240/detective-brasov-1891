@@ -21,7 +21,7 @@ nav a:hover{text-decoration:underline}
 nav button{margin-left:auto;font:inherit;color:inherit;background:#0c1712b0;border:1px solid var(--laton);border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
 .tapa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;max-width:1240px;margin:auto;gap:24px}
 .tapa>div{align-self:center;padding:24px 0 56px}
-.lugar{display:block;font:400 clamp(24px,3vw,36px)/1.2 "Old Standard TT",Georgia,serif;margin-top:14px}
+h1 img{width:100%;max-width:560px}
 .gancho{font-size:clamp(19px,1.9vw,23px);line-height:1.45;margin:18px 0 28px;max-width:34em}
 .kath{width:100%;max-width:640px;justify-self:end;max-height:76vh;object-fit:contain;object-position:bottom}
 .boton{display:inline-flex;align-items:center;min-height:54px;padding:8px 30px;border-radius:4px;background:var(--rojo);color:#fff6df;font-weight:700;font-size:20px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--laton),0 6px 0 #3d0c0c}
