@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Detective: Brașov, 1891</title>
+<meta name="claude:search" content="Website for Detective: Brașov, 1891, a watercolour detective visual novel for Windows where you solve cases by writing SQL queries. Visitors try a small query puzzle, meet the four characters, see screenshots and get the free beta. In Spanish and English, with dark green wallpaper, parchment and brass. Also known as: game landing page, download page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Novela visual de detectives donde los casos se resuelven con consultas SQL. Beta gratis para Windows, en español e inglés. A detective visual novel solved with SQL queries.">
+<meta property="og:title" content="Detective: Brașov, 1891">
+<meta property="og:description" content="Una novela visual de detectives donde se investiga con SQL. Beta gratis para Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marcelomendez6240.github.io/detective-brasov-1891/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Courier+Prime:wght@400;700&family=Old+Standard+TT:wght@400;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <a href="#caso"><span lang="es">Probar una consulta</span><span lang="en">Try a query</span></a>
+    <a href="#personajes"><span lang="es">Personajes</span><span lang="en">Characters</span></a>
+    <a href="#beta"><span lang="es">La beta</span><span lang="en">The beta</span></a>
+    <button id="idioma" type="button"><span lang="es">English</span><span lang="en">Español</span></button>
+  </nav>
+  <div class="tapa">
+    <div>
+      <h1><img src="img/logo.webp" width="1200" height="239" alt="Detective"><span class="lugar">Brașov, 1891</span></h1>
+      <p class="gancho"><span lang="es">Una ciudad con secretos, un despacho con el alquiler atrasado y una máquina que contesta preguntas. Usted investiga escribiendo consultas SQL.</span><span lang="en">A city with secrets, an office behind on its rent, and a machine that answers questions. You investigate by writing SQL queries.</span></p>
+      <a class="boton" href="#descarga" data-descarga id="portada"><span lang="es">Conocer la beta</span><span lang="en">See the beta</span></a>
+      <p class="nota"><span lang="es">Gratis, para Windows. En español e inglés. No hace falta saber programar.</span><span lang="en">Free, for Windows. In English and Spanish. No programming experience needed.</span></p>
+    </div>
+    <img class="kath" src="img/katherine.webp" width="1000" height="1104" alt="Katherine Shine">
+  </div>
+</header>
+
+<main>
+<section id="caso" class="papel">
+  <div class="ancho">
+    <h2><span lang="es">Las pistas están en las tablas</span><span lang="en">The clues are in the tables</span></h2>
+    <p class="intro"><span lang="es">Anoche, a las 21:00, desapareció la caja de una posada. Se vio salir a alguien con botas embarradas, y la puerta trasera se abrió con llave. Agregue condiciones a la consulta hasta que quede una sola persona.</span><span lang="en">Last night at 21:00, an inn's cash box disappeared. Someone was seen leaving in muddy boots, and the back door was opened with a key. Add conditions to the query until only one person is left.</span></p>
+    <div class="maquina">
+      <div class="hoja">
+        <pre id="consulta" aria-live="polite"></pre>
+        <div id="condiciones" class="condiciones"></div>
+        <p id="veredicto" class="veredicto" aria-live="polite"></p>
+      </div>
+      <table>
+        <thead><tr id="columnas"></tr></thead>
+        <tbody id="filas"></tbody>
+      </table>
+    </div>
+    <p class="chica"><span lang="es">Este caso es un ejemplo hecho para la página: no está en el juego, así que no le arruina nada. En el juego la consulta la escribe usted, o la arma con bloques.</span><span lang="en">This case was made for this page and isn't in the game, so it spoils nothing. In the game you write the query yourself, or build it with blocks.</span></p>
+  </div>
+</section>
+
+<section id="personajes" class="elenco">
+  <div class="ancho">
+    <h2><span lang="es">Quién toca a la puerta</span><span lang="en">Who comes knocking</span></h2>
+    <p class="intro"><span lang="es">Usted es Silas Vane, investigador privado. Lo que decida cambia cuánto confía en usted cada uno de ellos.</span><span lang="en">You are Silas Vane, private investigator. What you decide changes how far each of them trusts you.</span></p>
+    <ul class="gente">
+      <li><img loading="lazy" src="img/katherine-seria.webp" width="1000" height="1104" alt=""><h3>Katherine Shine</h3><p><span lang="es">Secretaria del despacho. Explica cada idea nueva con un ejemplo, y nunca le regala la respuesta.</span><span lang="en">The office secretary. She explains each new idea with an example, and never hands you the answer.</span></p></li>
+      <li><img loading="lazy" src="img/sebastian.webp" width="1000" height="1104" alt=""><h3>Lord Sebastian Black</h3><p><span lang="es">Aristócrata y benefactor de la ciudad. Trae el primer caso, y la máquina para resolverlo.</span><span lang="en">Aristocrat and benefactor of the city. He brings the first case, and the machine to solve it.</span></p></li>
+      <li><img loading="lazy" src="img/arthur.webp" width="1000" height="1105" alt=""><h3><span lang="es">Inspector Arthur Graves</span><span lang="en">Inspector Arthur Graves</span></h3><p><span lang="es">Policía, duerme poco y desconfía de la «maquinita». Vino por orden, no por fe.</span><span lang="en">A policeman who sleeps little and distrusts the “little machine”. He came under orders, not out of faith.</span></p></li>
+      <li><img loading="lazy" src="img/victor.webp" width="1000" height="1104" alt=""><h3>Victor Price</h3><p><span lang="es">Consejero municipal. Perdió una votación por diez votos y quiere que alguien revise las urnas.</span><span lang="en">City councillor. He lost a vote by ten ballots and wants someone to check the boxes.</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="capturas">
+  <div class="ancho">
+    <h2><span lang="es">Así se ve</span><span lang="en">How it looks</span></h2>
+    <div class="fotos">
+      <figure><img loading="lazy" src="img/juego-sebastian.webp" width="957" height="540" alt=""><figcaption><span lang="es">Una visita a deshora</span><span lang="en">A visit at a late hour</span></figcaption></figure>
+      <figure><img loading="lazy" src="img/juego-katherine.webp" width="957" height="540" alt=""><figcaption><span lang="es">Katherine, en el despacho</span><span lang="en">Katherine, in the office</span></figcaption></figure>
+      <figure><img loading="lazy" src="img/juego-victor.webp" width="957" height="540" alt=""><figcaption><span lang="es">El consejero Price se presenta</span><span lang="en">Councillor Price introduces himself</span></figcaption></figure>
+      <figure><img loading="lazy" src="img/billar.webp" width="960" height="540" alt=""><figcaption><span lang="es">Billar en la taberna</span><span lang="en">Billiards at the tavern</span></figcaption></figure>
+    </div>
+    <p class="chica"><span lang="es">Capturas de una versión en desarrollo.</span><span lang="en">Screenshots from a version in development, shown in Spanish. The game is also fully in English.</span></p>
+  </div>
+</section>
+
+<section id="beta" class="papel">
+  <div class="ancho">
+    <h2><span lang="es">Cuatro casos, de cero a JOIN</span><span lang="en">Four cases, from zero to JOIN</span></h2>
+    <p class="intro"><span lang="es">La beta trae el tutorial completo, de 30 a 60 minutos. Cada acto suma unas pocas instrucciones de SQL.</span><span lang="en">The beta includes the full tutorial, 30 to 60 minutes long. Each act adds a few SQL instructions.</span></p>
+    <ol class="actos">
+      <li><b><span lang="es">Acto I</span><span lang="en">Act I</span></b><h3><span lang="es">El reloj de la mansión Black</span><span lang="en">The Black mansion watch</span></h3><code>SELECT · FROM · WHERE · AND</code></li>
+      <li><b><span lang="es">Acto II</span><span lang="en">Act II</span></b><h3><span lang="es">Sombras sobre los tejados</span><span lang="en">Shadows over the rooftops</span></h3><code>ORDER BY · LIMIT · LIKE</code></li>
+      <li><b><span lang="es">Acto III</span><span lang="en">Act III</span></b><h3><span lang="es">Las urnas del consejo</span><span lang="en">The council ballot boxes</span></h3><code>COUNT · GROUP BY · JOIN</code></li>
+      <li><b><span lang="es">Acto IV</span><span lang="en">Act IV</span></b><h3><span lang="es">Cuentas de la vieja Brașov</span><span lang="en">Accounts of old Brașov</span></h3><code>BETWEEN</code></li>
+    </ol>
+    <div class="extras">
+      <p><strong><span lang="es">Modo infinito.</span><span lang="en">Endless mode.</span></strong> <span lang="es">Una pizarra con casos nuevos, del 1 al 5 en dificultad, para seguir practicando.</span><span lang="en">A board of new cases, from difficulty 1 to 5, to keep practising.</span></p>
+      <p><strong><span lang="es">La taberna.</span><span lang="en">The tavern.</span></strong> <span lang="es">Dardos y billar entre caso y caso.</span><span lang="en">Darts and billiards between cases.</span></p>
+      <p><strong><span lang="es">Para jugar cómodo.</span><span lang="en">Comfortable to play.</span></strong> <span lang="es">Consultas con bloques en lugar de teclado, letra grande, alto contraste y movimiento reducido.</span><span lang="en">Block-built queries instead of typing, large text, high contrast and reduced motion.</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="descarga" class="puerta">
+  <div class="ancho dos">
+    <div>
+      <h2><span lang="es">La beta para Windows</span><span lang="en">The beta for Windows</span></h2>
+      <p id="estado"><span lang="es">La beta está casi lista. El botón se activa acá mismo cuando salga.</span><span lang="en">The beta is almost ready. The button will go live right here when it's out.</span></p>
+      <a class="boton" id="bajar" data-descarga aria-disabled="true"><span lang="es">Próximamente</span><span lang="en">Coming soon</span></a>
+      <p class="nota"><span lang="es">Windows 10 u 11 de 64 bits, con una placa de video compatible con DirectX 12.</span><span lang="en">64-bit Windows 10 or 11, with a DirectX 12 compatible graphics card.</span></p>
+    </div>
+    <div>
+      <h3><span lang="es">Cómo se instala</span><span lang="en">How to install it</span></h3>
+      <ol>
+        <li><span lang="es">Descargue el archivo .zip y descomprímalo en una carpeta.</span><span lang="en">Download the .zip file and extract it to a folder.</span></li>
+        <li><span lang="es">Abra el programa Detective que está adentro.</span><span lang="en">Open the Detective program inside.</span></li>
+        <li><span lang="es">Windows puede mostrar un aviso azul porque el juego todavía no tiene firma digital. Si lo descargó de esta página, elija «Más información» y después «Ejecutar de todas formas».</span><span lang="en">Windows may show a blue warning because the game isn't digitally signed yet. If you downloaded it from this page, choose “More info” and then “Run anyway”.</span></li>
+      </ol>
+      <h3><span lang="es">Cuando termine, cuéntenos</span><span lang="en">When you're done, tell us</span></h3>
+      <p><span lang="es">La encuesta lleva unos 3 minutos y es anónima, salvo que quiera dejar su correo. <a href="https://docs.google.com/forms/d/e/1FAIpQLSdpHqaL38gs3uKnePXi95H4Gtd972LfIQhswHGBFX7koTdUaA/viewform">Responder la encuesta</a></span><span lang="en">The survey takes about 3 minutes and is anonymous unless you choose to leave your email. <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5pLjV8RG8LpFSugUNmjuaqi7_MiPks4UScBjnv5tPvhXBNA/viewform">Take the survey</a></span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="ancho pie">
+    <img src="img/loopfall.webp" width="360" height="360" alt="Loopfall Studio">
+    <div>
+      <p><span lang="es">Un juego de Loopfall Studio.</span><span lang="en">A Loopfall Studio game.</span></p>
+      <p class="chica"><span lang="es">Hecho con Unreal® Engine. Unreal® es una marca comercial o marca registrada de Epic Games, Inc. en los Estados Unidos y otros países. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. Todos los derechos reservados.</span><span lang="en">Made with Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.</span></p>
+    </div>
+  </div>
+</footer>
+<script src="pagina.js"></script>
+</body>
+</html>

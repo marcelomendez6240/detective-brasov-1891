@@ -1,0 +1,91 @@
+:root{color-scheme:dark;--verde:#14241d;--verde2:#1d342a;--papel:#ecdcb5;--tinta:#2a1c12;--claro:#f4ead0;--rojo:#7d1d1c;--laton:#e0b04c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--verde);color:var(--claro);font:18px/1.55 Alegreya,Georgia,serif;overflow-x:clip}
+html[lang=es] [lang=en],html[lang=en] [lang=es]{display:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+h2{font:700 clamp(32px,4.6vw,52px)/1.05 "Old Standard TT",Georgia,serif;text-wrap:balance}
+h3{font:700 22px/1.2 "Old Standard TT",Georgia,serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laton);outline-offset:3px}
+.ancho{max-width:1240px;margin:auto}
+section,footer{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.intro{max-width:62ch;margin-top:14px;font-size:19px}
+.chica{font-size:15px;line-height:1.5;max-width:75ch;margin-top:18px}
+
+.hero{position:relative;background:linear-gradient(90deg,#0c1712e6 0,#0c171299 48%,#0c171226),url(img/despacho.webp) 60% 30%/cover;padding:0 max(5vw,16px);overflow:hidden}
+nav{display:flex;gap:clamp(14px,3vw,34px);align-items:center;max-width:1240px;margin:auto;padding:14px 0}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav button{margin-left:auto;font:inherit;color:inherit;background:#0c1712b0;border:1px solid var(--laton);border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
+.tapa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;max-width:1240px;margin:auto;gap:24px}
+.tapa>div{align-self:center;padding:24px 0 56px}
+.lugar{display:block;font:400 clamp(24px,3vw,36px)/1.2 "Old Standard TT",Georgia,serif;margin-top:14px}
+.gancho{font-size:clamp(19px,1.9vw,23px);line-height:1.45;margin:18px 0 28px;max-width:34em}
+.kath{width:100%;max-width:640px;justify-self:end;max-height:76vh;object-fit:contain;object-position:bottom}
+.boton{display:inline-flex;align-items:center;min-height:54px;padding:8px 30px;border-radius:4px;background:var(--rojo);color:#fff6df;font-weight:700;font-size:20px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--laton),0 6px 0 #3d0c0c}
+.boton:hover{background:#962625}
+.boton[aria-disabled=true]{background:#33463c;box-shadow:inset 0 0 0 1px #7f8f80;color:#dfe5d6;cursor:default}
+.nota{margin-top:20px;font-size:16px;max-width:44ch}
+
+.papel{background:var(--papel);color:var(--tinta)}
+.maquina{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);margin-top:34px;align-items:start}
+.hoja{background:#fbf3dc;padding:clamp(18px,2.4vw,30px);box-shadow:0 10px 24px #2a1c1238}
+pre{margin:0;font:400 clamp(15px,1.5vw,18px)/1.6 "Courier Prime",Courier,monospace;white-space:pre-wrap;min-height:8em}
+pre b{color:var(--rojo)}
+.condiciones{display:grid;gap:10px;margin-top:16px}
+.condiciones button{font:700 16px/1.3 "Courier Prime",Courier,monospace;text-align:left;min-height:46px;padding:8px 14px;border:1px solid var(--tinta);border-radius:4px;background:transparent;color:var(--tinta);cursor:pointer}
+.condiciones button::before{content:"+ "}
+.condiciones [aria-pressed=true]{background:var(--tinta);color:var(--papel)}
+.condiciones [aria-pressed=true]::before{content:"− "}
+.veredicto{margin-top:18px;min-height:3.2em;font-weight:700}
+table{width:100%;border-collapse:collapse;font:400 16px/1.35 "Courier Prime",Courier,monospace}
+th{text-align:left;border-bottom:2px solid var(--tinta);padding:8px 6px}
+td{border-bottom:1px solid #2a1c1240;padding:11px 6px}
+tr.fuera td{color:#2a1c1299;text-decoration:line-through}
+tr.unica td{background:var(--rojo);color:#fff6df;font-weight:700}
+
+.elenco{background:var(--rojo) linear-gradient(#6b1717,#7d1d1c)}
+.gente{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:20px}
+.gente img{width:100%;border-bottom:3px solid var(--laton)}
+.gente h3{margin:16px 0 6px}
+
+.capturas{background:var(--verde)}
+.fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:30px}
+.fotos img{width:100%;aspect-ratio:16/9;object-fit:cover}
+figcaption{margin-top:8px;font-size:17px}
+
+.actos{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;border-top:3px solid var(--tinta)}
+.actos li{padding:18px 20px 22px 0}
+.actos b{color:var(--rojo);font-size:20px}
+.actos h3{margin:4px 0 12px;font-size:25px}
+code{font:700 16px/1.6 "Courier Prime",Courier,monospace}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:26px;border-top:1px solid #2a1c1266;padding-top:24px}
+
+.puerta{background:linear-gradient(90deg,#0c1712f5,#0c1712c4),url(img/chimenea.webp) center/cover}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,90px)}
+#estado{margin:16px 0 26px;font-size:20px;max-width:36ch}
+.puerta ol{padding-left:1.3em;margin:12px 0 32px}
+.puerta li{margin-bottom:10px}
+.puerta li::marker{color:var(--laton)}
+.puerta h3+p{margin-top:8px}
+.puerta p a{color:var(--laton)}
+
+footer{background:#0d1813;padding-block:40px}
+.pie{display:flex;gap:28px;align-items:center}
+.pie img{width:130px;flex:none}
+.pie .chica{margin-top:8px}
+
+@media(max-width:900px){.gente,.actos{grid-template-columns:repeat(2,minmax(0,1fr))}.maquina,.extras{grid-template-columns:minmax(0,1fr)}.extras{gap:16px}}
+@media(max-width:640px){
+  .tapa,.dos,.fotos{grid-template-columns:minmax(0,1fr)}
+  .tapa{gap:0}.tapa>div{padding:12px 0 8px}.kath{justify-self:center;width:88%;max-height:none}
+  .hero{background:linear-gradient(#0c1712d9,#0c171280),url(img/despacho.webp) 40% 30%/cover}
+  nav{font-size:16px}nav a:first-child{display:none}
+  .gente{gap:26px 16px}.gente p{font-size:16px}.gente h3{font-size:19px}
+  .actos li{padding-right:14px}.actos h3{font-size:21px}
+  table{font-size:14px}th,td{padding-inline:4px}
+  .pie{align-items:flex-start}.pie img{width:84px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
