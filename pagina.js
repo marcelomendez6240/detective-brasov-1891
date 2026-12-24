@@ -19,7 +19,7 @@ if (BETA_LISTA) {
   document.querySelectorAll('[data-descarga]').forEach(a => a.href = ARCHIVO);
   $('bajar').removeAttribute('aria-disabled');
   $('portada').innerHTML = $('bajar').innerHTML = '<span lang="es">Descargar la beta</span><span lang="en">Download the beta</span>';
-  $('estado').innerHTML = '<span lang="es">La beta es gratis y no pide registrarse.</span><span lang="en">The beta is free, with no sign-up.</span>';
+  $('estado').innerHTML = '<span lang="es">El tutorial, Actos I a IV. Gratis y sin registrarse.</span><span lang="en">The tutorial, Acts I to IV. Free, with no sign-up.</span>';
 }
 
 // --- El caso de ejemplo ---
