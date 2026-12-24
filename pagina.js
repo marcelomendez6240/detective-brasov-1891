@@ -1,6 +1,6 @@
-// Cuando esté el juego: poner true y publicar la descarga con el nombre 1891-A-SQL-Mystery-Beta.zip
+// true: el botón descarga el juego. Para una versión nueva, publicar la descarga con el nombre 1891-A-SQL-Mystery-Beta.zip
 // en https://github.com/marcelomendez6240/detective-brasov-1891/releases
-const BETA_LISTA = false;
+const BETA_LISTA = true;
 const ARCHIVO = 'https://github.com/marcelomendez6240/detective-brasov-1891/releases/latest/download/1891-A-SQL-Mystery-Beta.zip';
 
 const raiz = document.documentElement;
