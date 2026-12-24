@@ -70,6 +70,7 @@ code{font:700 16px/1.6 "Courier Prime",Courier,monospace}
 .puerta li{margin-bottom:10px}
 .puerta li::marker{color:var(--laton)}
 .puerta h3+p{margin-top:8px}
+.otro{margin-top:32px}
 .puerta p a{color:var(--laton)}
 
 footer{background:#0d1813;padding-block:40px}
